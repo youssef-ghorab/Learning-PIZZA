@@ -11,7 +11,7 @@
 ### الخطوات
 1. افتح __git__/__cmd__   
 2.  اكتب 
- ```https://github.com/youssef-ghorab/Learning-PIZZA.git```  
+ ```git clone https://github.com/youssef-ghorab/Learning-PIZZA.git```  
 3. ادخل الى __Visual Studio__   
 4. اضغط على فتح مشروع موجود
 5. ادخل الى مجلد المشروع   
